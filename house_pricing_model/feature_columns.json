@@ -1,0 +1,1 @@
+{"categorical_cols": ["Type", "City", "Currency", "Price range", "Area / Neighborhood"], "boolean_cols": ["Serviced", "Newly Built", "Furnished"], "numeric_cols": ["Bedrooms", "Bathrooms", "Toilets"], "target": "Price"}

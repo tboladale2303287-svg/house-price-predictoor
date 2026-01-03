@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+</head>
+<body>
+    <h2>Enter Property Details</h2>
+    <form action="/predict" method="post">
+        Type: <input type="text" name="Type"><br><br>
+        City: <input type="text" name="City"><br><br>
+        Currency: <input type="text" name="Currency"><br><br>
+        Price range: <input type="text" name="Price range"><br><br>
+        Area / Neighborhood: <input type="text" name="Area / Neighborhood"><br><br>
+        Serviced: <input type="checkbox" name="Serviced"><br><br>
+        Newly Built: <input type="checkbox" name="Newly Built"><br><br>
+        Furnished: <input type="checkbox" name="Furnished"><br><br>
+        Bedrooms: <input type="number" name="Bedrooms"><br><br>
+        Bathrooms: <input type="number" name="Bathrooms"><br><br>
+        Toilets: <input type="number" name="Toilets"><br><br>
+        <button type="submit">Predict Price</button>
+    </form>
+</body>
+</html>
